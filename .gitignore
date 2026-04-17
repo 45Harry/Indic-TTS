@@ -1,0 +1,15 @@
+*.pyc
+*.pth
+*.json
+*.DS_Store
+*.log
+inference/checkpoints
+*.wav
+Trainer/
+TTS/
+wandb/
+checkpoints/
+logs/
+output/
+dataset/
+venv/
